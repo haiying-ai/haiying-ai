@@ -11,6 +11,7 @@
 | [variety-game-host](https://github.com/haiying-ai/variety-game-host) | 综艺聚会游戏小程序。收录头部综艺里真实玩过的游戏，规则拆成"照着念就能开局"，出题由模型按节目风格现场生成而非静态题库。微信小程序 + 云数据库 |
 | [ruankao-team-study-tracker](https://github.com/haiying-ai/ruankao-team-study-tracker) | 软考备考的团队进度追踪。计划拆解、今日执行、背书自测、团队共享，可添加到桌面。Vue 3 + CloudBase |
 | [ai-freebie-radar](https://github.com/haiying-ai/ai-freebie-radar) | 每日核验 50+ 个 AI 平台的免费额度，自动汇总成一个页面。规则随时在变，所以它一直在跑 |
+| [wb-store-manager](https://github.com/haiying-ai/wb-store-manager) | Wildberries 店铺运营工具包。只读采集 → 分析 → 干跑 → 审批 → 执行 → 回读归档，本地优先，真实费率与成本只留在本机 |
 
 ### AI 技能与自动化
 
@@ -19,6 +20,7 @@
 | [pm-compass-49](https://github.com/haiying-ai/pm-compass-49) | 把项目管理的 49 个过程变成可执行的对话流程，每个过程都有输入、输出与判断标准，配 49 个测试案例 |
 | [x-to-feishu-article-skill](https://github.com/haiying-ai/x-to-feishu-article-skill) | 把 X 帖子或长文章完整归档为飞书文档。价值不在"搬文字"，而在归档后强制回读比对：标题、结构、图片数量对不上就不返回链接 |
 | [goofish-auto-ops](https://github.com/haiying-ai/goofish-auto-ops) | 闲鱼商品运营面板。同步、发布队列、定时扫描待发货订单并自动发货，幂等与风控间隔是设计重点 |
+| [aethergate-ai-gateway](https://github.com/haiying-ai/aethergate-ai-gateway) | 可自托管的 OpenAI 协议兼容 AI 网关。多上游路由、按成员发密钥、配额与用量结算；每次转发都落账本，单价按版本管理 |
 
 ## 做法
 
