@@ -21,6 +21,8 @@
 | [x-to-feishu-article-skill](https://github.com/haiying-ai/x-to-feishu-article-skill) | 把 X 帖子或长文章完整归档为飞书文档。价值不在"搬文字"，而在归档后强制回读比对：标题、结构、图片数量对不上就不返回链接 |
 | [goofish-auto-ops](https://github.com/haiying-ai/goofish-auto-ops) | 闲鱼商品运营面板。同步、发布队列、定时扫描待发货订单并自动发货，幂等与风控间隔是设计重点 |
 | [aethergate-ai-gateway](https://github.com/haiying-ai/aethergate-ai-gateway) | 可自托管的 OpenAI 协议兼容 AI 网关。多上游路由、按成员发密钥、配额与用量结算；每次转发都落账本，单价按版本管理 |
+| [hieroglyph-character-image](https://github.com/haiying-ai/hieroglyph-character-image) | 把「喜笑颜开的笑」这类短语变成象形文字拟人图：汉字笔画化作人物姿态，米色纸 + 黑色马克笔。有生图模型直接出图，没有就输出完整提示词 |
+| [handdrawn-painting-skill](https://github.com/haiying-ai/handdrawn-painting-skill) | 让 AI 生成的画像人画的。从 11 幅手绘原作拆出笔触、水痕、纸纹与留白规则，配分画种提示词模板与负向词，专治塑料感 |
 
 ## 做法
 
@@ -37,5 +39,5 @@
 
 ## 联系
 
-- 发现问题请直接开 Issue，各仓库都有对应的模板
-- 安全相关问题请走各仓库 `SECURITY.md` 里的私密报告入口，不要发公开 Issue
+- 发现问题请直接开 Issue
+- 安全相关问题请走 GitHub 的私密漏洞报告入口（仓库 Security → Report a vulnerability），不要发公开 Issue
