@@ -13,7 +13,7 @@
 <tbody>
 <tr><td width="250" align="left" nowrap><a href="https://github.com/haiying-ai/variety-game-host">variety-game-host</a></td><td>综艺聚会游戏小程序。收录头部综艺里真实玩过的游戏，规则拆成"照着念就能开局"，出题由模型按节目风格现场生成而非静态题库。微信小程序 + 云数据库</td></tr>
 <tr><td width="250" align="left" nowrap><a href="https://github.com/haiying-ai/ruankao-team-study-tracker">ruankao-team-study-tracker</a></td><td>软考备考的团队进度追踪。计划拆解、今日执行、背书自测、团队共享，可添加到桌面。Vue 3 + CloudBase</td></tr>
-<tr><td width="250" align="left" nowrap><a href="https://github.com/haiying-ai/ai-freebie-radar">ai-freebie-radar</a></td><td>每日核验 50+ 个 AI 平台的免费额度，自动汇总成一个页面。规则随时在变，所以它一直在跑</td></tr>
+<tr><td width="250" align="left" nowrap><a href="https://github.com/haiying-ai/ai-freebie-radar">ai-freebie-radar</a></td><td>每日核验 80+ 个 AI 平台的免费额度，自动汇总成一个页面。规则随时在变，所以它一直在跑</td></tr>
 <tr><td width="250" align="left" nowrap><a href="https://github.com/haiying-ai/wb-store-manager">wb-store-manager</a></td><td>Wildberries 店铺运营工具包。只读采集 → 分析 → 干跑 → 审批 → 执行 → 回读归档，本地优先，真实费率与成本只留在本机</td></tr>
 </tbody>
 </table>
@@ -31,6 +31,7 @@
 <tr><td width="250" align="left" nowrap><a href="https://github.com/haiying-ai/aethergate-ai-gateway">aethergate-ai-gateway</a></td><td>可自托管的 OpenAI 协议兼容 AI 网关。多上游路由、按成员发密钥、配额与用量结算；每次转发都落账本，单价按版本管理</td></tr>
 <tr><td width="250" align="left" nowrap><a href="https://github.com/haiying-ai/hieroglyph-character-image">hieroglyph-character-image</a></td><td>把「喜笑颜开的笑」这类短语变成象形文字拟人图：汉字笔画化作人物姿态，米色纸 + 黑色马克笔。有生图模型直接出图，没有就输出完整提示词</td></tr>
 <tr><td width="250" align="left" nowrap><a href="https://github.com/haiying-ai/handdrawn-painting-skill">handdrawn-painting-skill</a></td><td>让 AI 生成的画像人画的。从 11 幅手绘原作拆出笔触、水痕、纸纹与留白规则，配分画种提示词模板与负向词，专治塑料感</td></tr>
+<tr><td width="250" align="left" nowrap><a href="https://github.com/haiying-ai/aigc-short-drama-workshop">aigc-short-drama-workshop</a></td><td>AI 短剧全流程专家包：一句话创意 → 分集大纲 → 逐镜头分镜 → 角色四视图与资产一致性管理，6 个能力模块 + 3 个真实案例产出</td></tr>
 </tbody>
 </table>
 
